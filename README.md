@@ -1,6 +1,6 @@
 ## Hi 👋 I'm Harisudhan
 
-🚀 Entry-Level MERN Stack / Frontend Developer  
+🚀 Entry-Level MERN Stack Developer / Frontend Developer  
 💻 Passionate about building responsive and user-friendly web applications
 
 ---
