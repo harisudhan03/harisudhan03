@@ -44,7 +44,7 @@ Git, GitHub, VS Code, NPM, Postman, Thunder Client
 ### 🌐 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/hari-sudhan-/
 - 💻 GitHub: https://github.com/harisudhan03
-- 🌍 Portfolio: https://harisudhan-profile-hub.netlify.app
+- 🌍 Portfolio: https://harisudhan-portfolio.vercel.app/
 - 📧 Email: hharisudhan45@gmail.com
 
 ---
